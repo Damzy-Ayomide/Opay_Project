@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+    background-color: white;
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    width: 115px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #202020;
+    font-weight: bold;
+    margin-left: 30px;
+}
+
+nav a:hover {
+    color: #00c875;
+}
+
+#menu {
+    position: absolute;
+    opacity: 0;
+}
+
+.menu-btn {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.hero {
+    position: relative;
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 7%;
+}
+
+.hero-photo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right;
+}
+
+.shade {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(0,0,0,0.7), rgba(0,0,0,0.4) 45%, transparent 65%);
+}
+
+.hero-text {
+    position: relative;
+    width: 50%;
+    color: white;
+}
+
+.hero-text h1 {
+    font-size: 6vw;
+    margin-bottom: 25px;
+}
+
+.hero-text p {
+    font-size: 19px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.regulators {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+}
+
+.regulators img {
+    height: 45px;
+    background-color: white;
+    padding: 3px;
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+
+    .logo {
+        width: 90px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 10px 25px;
+        background-color: white;
+    }
+
+    nav a {
+        display: block;
+        margin: 15px 0;
+    }
+
+    #menu:checked ~ nav {
+        display: block;
+    }
+
+    .hero {
+        min-height: 90vh;
+        align-items: flex-end;
+        padding: 25px 5%;
+    }
+
+    .hero-photo {
+        object-position: top;
+    }
+
+    .shade {
+        background: linear-gradient(to bottom, transparent 40%, rgba(0,0,0,0.65) 65%, rgba(0,0,0,0.85));
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: 38px;
+        margin-bottom: 15px;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+        margin-bottom: 15px;
+    }
+
+    .regulators {
+        font-size: 13px;
+    }
+
+    .regulators img {
+        height: 28px;
+    }
+}
